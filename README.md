@@ -1,0 +1,42 @@
+# Dr.Ceutics — Website Digital Marketing (demo học phần)
+
+Website tĩnh nhiều trang cho chiến dịch **Skin Smart, Study Smart** theo `Digital_MKT-Gr5_1.md` và `Digital_MKT-Gr5_website_1.md`.
+
+## Chạy dự án
+
+```bash
+npm install
+npm run dev
+```
+
+Build bản deploy:
+
+```bash
+npm run build
+npm run preview
+```
+
+## Quy ước
+
+- HTML nhiều trang nằm ở thư mục gốc.
+- CSS dùng token chung trong `css/style.css` và breakpoint trong `css/responsive.css`.
+- JavaScript dùng ES modules trong `js/`.
+- Dữ liệu demo nằm trong `data/`; không thay claim/giá demo bằng dữ liệu thật nếu chưa được nhóm xác minh.
+- Trạng thái trình duyệt dùng namespace `drceutics:v1:`.
+- Asset tạm được đánh dấu trong `assets/README.md`; thay tại cùng đường dẫn để không phải sửa giao diện.
+
+## Video, liên kết chiến dịch và GA4
+
+Dùng `.env.example` làm mẫu cho `.env.local` hoặc đặt các biến tương ứng trong môi trường build:
+
+- `VITE_CAMPAIGN_VIDEO_URL`, `VITE_CAMPAIGN_POSTER_URL`, `VITE_CAMPAIGN_CAPTIONS_URL` trỏ đến video, poster và phụ đề WebVTT của nhóm. Nếu lưu vào `public/campaign/`, dùng đường dẫn ví dụ `/campaign/video.mp4`. Video chỉ tải nội dung khi người xem yêu cầu phát.
+- `VITE_PUBLIC_CAMPAIGN_URL` là URL HTTPS của trang chiến dịch đã deploy. Trang chiến dịch cho tải QR có UTM sau khi được cấu hình.
+- `VITE_CAMPAIGN_FACEBOOK_URL`, `VITE_CAMPAIGN_TIKTOK_URL` và `VITE_OFFICIAL_STORE_URL` chỉ nhập sau khi nhóm xác nhận đúng đích.
+- `VITE_GA4_ID` là Measurement ID của thuộc tính GA4 của nhóm. Dùng `VITE_ANALYTICS_DEBUG=true` để xem sự kiện demo trong console mà không cần ID. Dữ liệu gửi theo sự kiện dùng các trường đã chọn, loại truy vấn tìm kiếm và thông tin từ biểu mẫu đặt hàng.
+
+### Kiểm tra giai đoạn 6–7
+
+- Mở trang chiến dịch, phát video, bật phụ đề và thử phát lại. Mỗi lượt mở trang chỉ ghi `video_play` khi video thực sự phát lần đầu. Với tài nguyên đặt ngoài website, hãy dùng máy chủ cho phép truy cập phụ đề hoặc đặt file WebVTT cùng website.
+- Khi đặt URL HTTPS công khai, dùng mục **Link theo kênh truyền thông** để lấy link Facebook hoặc TikTok. QR poster dùng nguồn `poster`, kênh `qr`. Tất cả dùng chiến dịch UTM `shine_with_confidence`. Kiểm URL đích trên điện thoại trước khi in.
+- Khi đã cấu hình GA4, bật debug và đối chiếu sự kiện với [GA4 DebugView](https://developers.google.com/analytics/devguides/collection/ga4/troubleshoot). Trong bản dùng thử, ưu tiên console và tắt debug khi phát hành.
+- Đo theo cùng kỳ báo cáo và từng nguồn/kênh chiến dịch. Theo dõi số phiên vào landing page, tỷ lệ hoàn thành Quiz (`quiz_complete` / `quiz_start`), tỷ lệ hoàn tất đơn demo (`demo_order_complete` / `begin_checkout`) và số lượt `official_store_click`. Đếm theo người dùng hoặc phiên nhất quán khi dựng phễu. Lượt mua demo và lượt bấm gian hàng không dùng để tính doanh thu thật.
