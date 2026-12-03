@@ -1,0 +1,12 @@
+{
+  "status": "demo-fixture",
+  "tasks": [
+    { "id": "day-1", "day": 1, "title": "Chọn mục tiêu nhỏ", "description": "Xác định một mục tiêu chăm sóc da phù hợp lịch ôn thi." },
+    { "id": "day-2", "day": 2, "title": "Làm sạch đúng cách", "description": "Dành thời gian làm sạch dịu nhẹ và đọc hướng dẫn sản phẩm." },
+    { "id": "day-3", "day": 3, "title": "Kiểm tra dưỡng ẩm", "description": "Xem lại bước dưỡng ẩm bạn đang có." },
+    { "id": "day-4", "day": 4, "title": "Nhớ chống nắng", "description": "Kiểm tra bước chống nắng trong routine sáng." },
+    { "id": "day-5", "day": 5, "title": "Tối giản buổi tối", "description": "Sắp xếp routine tối ngắn gọn cho ngày ôn thi." },
+    { "id": "day-6", "day": 6, "title": "Theo dõi thói quen", "description": "Xem lại các bước và ghi nhớ bước dễ bỏ qua." },
+    { "id": "day-7", "day": 7, "title": "Duy trì sau thử thách", "description": "Tổng kết và chọn một bước tiếp tục duy trì." }
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "status": "demo-fixture",
+  "ingredients": [
+    { "id": "demo-glycerin", "name": "Glycerin", "description": "Mô tả thành phần đang chờ nhóm đối chiếu nguồn.", "sourceUrl": "" },
+    { "id": "demo-panthenol", "name": "Panthenol", "description": "Mô tả thành phần đang chờ nhóm đối chiếu nguồn.", "sourceUrl": "" },
+    { "id": "demo-niacinamide", "name": "Niacinamide", "description": "Mô tả thành phần đang chờ nhóm đối chiếu nguồn.", "sourceUrl": "" }
+  ]
+}

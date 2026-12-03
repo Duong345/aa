@@ -1,0 +1,38 @@
+@media (max-width: 64rem) {
+  .menu-button { display: grid; }
+  .site-nav { position: fixed; top: 5.2rem; right: 1rem; left: 1rem; display: none; max-height: calc(100vh - 7rem); padding: 1rem; overflow: auto; align-items: stretch; flex-direction: column; border: 1px solid var(--line); border-radius: 1rem; background: #fff; box-shadow: var(--shadow-lg); }
+  .site-nav.is-open { display: flex; }
+  .site-nav a { padding: .85rem 1rem; }
+  .header-actions .icon-link span:first-child { display: none; }
+  .grid-4 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .product-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .toolbar { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 48rem) {
+  .container { width: min(calc(100% - 1.25rem), var(--container)); }
+  .section { padding-block: 3.5rem; }
+  .split, .grid-2, .grid-3, .cart-layout { grid-template-columns: 1fr; }
+  .hero-copy { order: 1; }
+  .hero-art { order: 2; }
+  .hero-note { right: .75rem; bottom: .75rem; }
+  .form-grid { grid-template-columns: 1fr; }
+  .field--full { grid-column: auto; }
+  .summary { position: static; }
+  .footer-bottom { flex-direction: column; }
+}
+
+@media (max-width: 36rem) {
+  h1 { font-size: clamp(2.6rem, 15vw, 3.7rem); }
+  .brand img { width: 8.8rem; }
+  .header-actions .icon-link { padding-inline: .65rem; }
+  .grid-4, .product-grid, .toolbar, .footer-grid { grid-template-columns: 1fr; }
+  .product-actions { flex-direction: column; }
+  .cluster .btn { width: 100%; }
+  .cart-row { grid-template-columns: 4.5rem minmax(0, 1fr); }
+  .cart-row img { width: 4.5rem; }
+  .cart-row > :last-child { grid-column: 2; }
+  .challenge-day { grid-template-columns: auto 1fr; }
+  .challenge-day > :last-child { grid-column: 2; }
+}

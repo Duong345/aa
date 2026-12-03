@@ -1,0 +1,6 @@
+{
+  "status": "demo-fixture",
+  "discounts": [
+    { "code": "SKINSMART7", "type": "percent", "value": 10, "minimumVnd": 200000, "requiresChallenge": true, "active": true }
+  ]
+}

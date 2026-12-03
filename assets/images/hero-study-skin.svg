@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="620" viewBox="0 0 760 620" role="img" aria-labelledby="title desc">
+  <title id="title">Minh họa chăm sóc da mùa thi</title><desc id="desc">Minh họa tạm thời gồm sách, lịch học và chai sản phẩm demo</desc>
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#dff4ee"/><stop offset="1" stop-color="#ffe0d6"/></linearGradient></defs>
+  <rect width="760" height="620" rx="56" fill="url(#bg)"/>
+  <circle cx="588" cy="145" r="86" fill="#fff" opacity=".65"/>
+  <path d="M92 446c82-116 190-147 318-93 87 37 165 32 258-14v194H92z" fill="#0f6f61" opacity=".12"/>
+  <rect x="105" y="383" width="282" height="36" rx="8" fill="#fff" transform="rotate(-7 105 383)"/>
+  <rect x="128" y="430" width="280" height="36" rx="8" fill="#f7b6a3" transform="rotate(5 128 430)"/>
+  <rect x="474" y="207" width="134" height="252" rx="32" fill="#fff" stroke="#0f6f61" stroke-width="5"/>
+  <rect x="505" y="157" width="72" height="71" rx="17" fill="#12342f"/>
+  <circle cx="541" cy="319" r="39" fill="#dff4ee"/>
+  <path d="M521 319h40M541 299v40" stroke="#0f6f61" stroke-width="5" stroke-linecap="round"/>
+  <text x="541" y="381" text-anchor="middle" fill="#12342f" font-family="Arial, sans-serif" font-size="18" font-weight="700">DEMO</text>
+  <text x="62" y="86" fill="#12342f" font-family="Arial, sans-serif" font-size="24" font-weight="700">SKIN SMART</text>
+  <text x="62" y="120" fill="#0f6f61" font-family="Arial, sans-serif" font-size="24">STUDY SMART</text>
+</svg>
