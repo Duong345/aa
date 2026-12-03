@@ -41,3 +41,4 @@ Dùng `.env.example` làm mẫu cho `.env.local` hoặc đặt các biến tươ
 - Khi đã cấu hình GA4, bật debug và đối chiếu sự kiện với [GA4 DebugView](https://developers.google.com/analytics/devguides/collection/ga4/troubleshoot). Trong bản dùng thử, ưu tiên console và tắt debug khi phát hành.
 - Đo theo cùng kỳ báo cáo và từng nguồn/kênh chiến dịch. Theo dõi số phiên vào landing page, tỷ lệ hoàn thành Quiz (`quiz_complete` / `quiz_start`), tỷ lệ hoàn tất đơn demo (`demo_order_complete` / `begin_checkout`) và số lượt `official_store_click`. Đếm theo người dùng hoặc phiên nhất quán khi dựng phễu. Lượt mua demo và lượt bấm gian hàng không dùng để tính doanh thu thật.
 # aa
+# aa
