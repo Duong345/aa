@@ -749,6 +749,10 @@ body { background: #fbfbfa; }
 .routine-layout li + li { margin-top: .5rem; }
 .campaign-video { width: 100%; overflow: hidden; border-radius: 1rem; }
 .campaign-video video { display: block; width: 100%; aspect-ratio: 16 / 9; background: #171717; }
+.btn:is([data-share-campaign], [data-generate-qr]) {
+  font-weight: 400;
+  line-height: 1.35;
+}
 .campaign-qr { margin-top: 1rem; }
 .campaign-qr img { display: block; max-width: 100%; height: auto; margin-top: .75rem; }
 .campaign-qr button[hidden] { display: none; }
