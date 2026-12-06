@@ -36,7 +36,7 @@ npm run preview
 Dùng `.env.example` làm mẫu cho `.env.local` hoặc đặt các biến tương ứng trong môi trường build:
 
 - `VITE_CAMPAIGN_VIDEO_URL`, `VITE_CAMPAIGN_POSTER_URL`, `VITE_CAMPAIGN_CAPTIONS_URL` trỏ đến video, poster và phụ đề WebVTT của nhóm. Nếu lưu vào `public/campaign/`, dùng đường dẫn ví dụ `/campaign/video.mp4`. Video chỉ tải nội dung khi người xem yêu cầu phát.
-- `VITE_PUBLIC_CAMPAIGN_URL` là URL HTTPS của trang chiến dịch đã deploy. Trang chiến dịch cho tải QR có UTM sau khi được cấu hình.
+- `VITE_PUBLIC_CAMPAIGN_URL` là URL HTTPS của trang chiến dịch đã deploy. Bản production dùng URL công khai trong `.env.production` để bật tải QR và link có UTM. Khi chuyển domain, cập nhật URL ở đó hoặc ghi đè trong Environment Variables trên Vercel.
 - `VITE_CAMPAIGN_FACEBOOK_URL`, `VITE_CAMPAIGN_TIKTOK_URL` và `VITE_OFFICIAL_STORE_URL` chỉ nhập sau khi nhóm xác nhận đúng đích.
 - `VITE_GA4_ID` là Measurement ID của thuộc tính GA4 của nhóm. Dùng `VITE_ANALYTICS_DEBUG=true` để xem sự kiện demo trong console mà không cần ID. Dữ liệu gửi theo sự kiện dùng các trường đã chọn, loại truy vấn tìm kiếm và thông tin từ biểu mẫu đặt hàng.
 
