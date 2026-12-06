@@ -39,6 +39,19 @@ function campaignMetadata(config) {
 }
 
 export default defineConfig(({ mode }) => ({
-  plugins: [campaignMetadata(loadEnv(mode, process.cwd()))],
+  plugins: [
+    {
+      name: "site-favicon",
+      transformIndexHtml: {
+        order: "pre",
+        handler: () => [{
+          tag: "link",
+          attrs: { rel: "icon", type: "image/svg+xml", href: "./assets/logos/favicon.svg" },
+          injectTo: "head",
+        }],
+      },
+    },
+    campaignMetadata(loadEnv(mode, process.cwd())),
+  ],
   build: { rollupOptions: { input: htmlEntries } },
 }));

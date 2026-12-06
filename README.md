@@ -1,6 +1,6 @@
 # Dr.Ceutics — Website Digital Marketing (demo học phần)
 
-Website tĩnh nhiều trang cho chiến dịch **Skin Smart, Study Smart** theo `Digital_MKT-Gr5_1.md` và `Digital_MKT-Gr5_website_1.md`.
+Website tĩnh nhiều trang cho chiến dịch **Wash Away, Shine On**. Big Idea là **Wash Away the Day, Keep Your Glow**.
 
 ## Chạy dự án
 
@@ -25,6 +25,12 @@ npm run preview
 - Trạng thái trình duyệt dùng namespace `drceutics:v1:`.
 - Asset tạm được đánh dấu trong `assets/README.md`; thay tại cùng đường dẫn để không phải sửa giao diện.
 
+### Quy ước tư vấn da
+
+- Bộ Quiz mới lưu theo phiên bản. Hồ sơ từ bộ câu hỏi cũ cần làm lại để có đủ thông tin.
+- Điểm được tính theo trọng số 30/30/20/10/10 và xếp theo nhóm chức năng. Loại da chưa đủ dữ liệu nhận điểm trung tính 50 ở bước cơ bản. Khi chọn “Da không có vấn đề cụ thể”, điểm nhu cầu dùng để ưu tiên các bước cơ bản. Đồng điểm thì ưu tiên giá thấp hơn, sau đó theo mã SKU.
+- Khi dựng routine, ngân sách cho mỗi lựa chọn là số tiền mua mới còn lại sau khi dành chỗ cho các bước thiết yếu phù hợp. Bước chuyên biệt chỉ được chọn tự động với SKU có cờ `compatibilityVerified` do nhóm xác nhận. Sản phẩm đang có mà chưa biết SKU được để trống giá.
+
 ## Video, liên kết chiến dịch và GA4
 
 Dùng `.env.example` làm mẫu cho `.env.local` hoặc đặt các biến tương ứng trong môi trường build:
@@ -37,8 +43,7 @@ Dùng `.env.example` làm mẫu cho `.env.local` hoặc đặt các biến tươ
 ### Kiểm tra giai đoạn 6–7
 
 - Mở trang chiến dịch, phát video, bật phụ đề và thử phát lại. Mỗi lượt mở trang chỉ ghi `video_play` khi video thực sự phát lần đầu. Với tài nguyên đặt ngoài website, hãy dùng máy chủ cho phép truy cập phụ đề hoặc đặt file WebVTT cùng website.
-- Khi đặt URL HTTPS công khai, dùng mục **Link theo kênh truyền thông** để lấy link Facebook hoặc TikTok. QR poster dùng nguồn `poster`, kênh `qr`. Tất cả dùng chiến dịch UTM `shine_with_confidence`. Kiểm URL đích trên điện thoại trước khi in.
+- Khi đặt URL HTTPS công khai, dùng mục **Link theo kênh truyền thông** để lấy link Facebook hoặc TikTok. QR poster dùng nguồn `poster`, kênh `qr`. Tất cả dùng chiến dịch UTM `wash_away_shine_on`. Kiểm URL đích trên điện thoại trước khi in.
 - Khi đã cấu hình GA4, bật debug và đối chiếu sự kiện với [GA4 DebugView](https://developers.google.com/analytics/devguides/collection/ga4/troubleshoot). Trong bản dùng thử, ưu tiên console và tắt debug khi phát hành.
 - Đo theo cùng kỳ báo cáo và từng nguồn/kênh chiến dịch. Theo dõi số phiên vào landing page, tỷ lệ hoàn thành Quiz (`quiz_complete` / `quiz_start`), tỷ lệ hoàn tất đơn demo (`demo_order_complete` / `begin_checkout`) và số lượt `official_store_click`. Đếm theo người dùng hoặc phiên nhất quán khi dựng phễu. Lượt mua demo và lượt bấm gian hàng không dùng để tính doanh thu thật.
-# aa
 # aa

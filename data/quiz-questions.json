@@ -1,15 +1,319 @@
 {
-  "status": "demo-fixture",
+  "version": 2,
   "questions": [
-    { "id": "Q01", "text": "Bạn tự nhận định da mình thuộc loại nào?", "type": "single", "options": [{"value":"dry","label":"Da khô"},{"value":"oily","label":"Da dầu"},{"value":"combination","label":"Da hỗn hợp"},{"value":"normal","label":"Da thường"},{"value":"unknown","label":"Chưa rõ"}] },
-    { "id": "Q02", "text": "Sau khi rửa mặt khoảng 20–30 phút, da bạn thường thế nào?", "type": "single", "options": [{"value":"dry","label":"Căng khô"},{"value":"oily","label":"Bóng dầu nhiều vùng"},{"value":"combination","label":"Dầu vùng chữ T, má ít dầu hoặc khô"},{"value":"normal","label":"Dễ chịu"},{"value":"unknown","label":"Khó nói"}] },
-    { "id": "Q03", "text": "Đến giữa ngày, da bạn thường thế nào?", "type": "single", "options": [{"value":"oily","label":"Bóng dầu nhiều vùng"},{"value":"combination","label":"Dầu chủ yếu vùng chữ T"},{"value":"dry","label":"Thường vẫn khô"},{"value":"normal","label":"Ổn định"},{"value":"unknown","label":"Khó nói"}] },
-    { "id": "Q04", "text": "Khi thử sản phẩm mới, da bạn phản ứng thế nào?", "type": "single", "options": [{"value":"often","label":"Thường dễ khó chịu"},{"value":"sometimes","label":"Đôi khi khó chịu"},{"value":"rarely","label":"Hiếm khi"},{"value":"unknown","label":"Chưa rõ"}] },
-    { "id": "Q05", "text": "Nhu cầu chính bạn muốn ưu tiên?", "type": "single", "options": [{"value":"oil","label":"Dầu và bít tắc"},{"value":"dehydration","label":"Khô, thiếu ẩm"},{"value":"marks","label":"Vết thâm sau mụn"},{"value":"dullness","label":"Da trông xỉn màu"},{"value":"basic","label":"Chăm sóc cơ bản"}] },
-    { "id": "Q06", "text": "Bạn còn quan tâm thêm điều gì?", "type": "single", "options": [{"value":"oil","label":"Dầu và bít tắc"},{"value":"dehydration","label":"Khô, thiếu ẩm"},{"value":"marks","label":"Vết thâm sau mụn"},{"value":"dullness","label":"Da trông xỉn màu"},{"value":"none","label":"Không có nhu cầu phụ"}] },
-    { "id": "Q07", "text": "Mức độ quen thuộc của bạn với skincare?", "type": "single", "options": [{"value":"beginner","label":"Mới bắt đầu"},{"value":"regular","label":"Đã có routine cơ bản"},{"value":"experienced","label":"Khá quen thuộc"}] },
-    { "id": "Q08", "text": "Bạn có bao nhiêu thời gian cho mỗi routine?", "type": "single", "options": [{"value":"under-3","label":"Dưới 3 phút"},{"value":"3-5","label":"3–5 phút"},{"value":"over-5","label":"Trên 5 phút"}] },
-    { "id": "Q09", "text": "Ngân sách cho toàn bộ sản phẩm mua mới?", "type": "single", "options": [{"value":"200000","label":"Đến 200.000đ"},{"value":"400000","label":"Trên 200.000đ đến 400.000đ"},{"value":"600000","label":"Trên 400.000đ đến 600.000đ"},{"value":"flexible","label":"Linh hoạt"}] },
-    { "id": "Q10", "text": "Bạn đã có sản phẩm nào muốn tiếp tục dùng?", "type": "single", "options": [{"value":"cleanse","label":"Sữa rửa mặt"},{"value":"moisturize","label":"Dưỡng ẩm"},{"value":"sunscreen","label":"Chống nắng"},{"value":"none","label":"Chưa có mục nào"}] }
+    {
+      "id": "Q01",
+      "text": "Bạn tự nhận thấy mình thuộc loại da nào?",
+      "type": "single",
+      "options": [
+        {
+          "value": "oily",
+          "label": "Da dầu – Da thường xuyên bóng dầu."
+        },
+        {
+          "value": "dry",
+          "label": "Da khô – Da thường có cảm giác khô căng, thiếu ẩm."
+        },
+        {
+          "value": "combination-oily",
+          "label": "Da hỗn hợp thiên dầu – Vùng chữ T đổ nhiều dầu."
+        },
+        {
+          "value": "combination-dry",
+          "label": "Da hỗn hợp thiên khô – Vùng má thường khô hơn."
+        },
+        {
+          "value": "normal",
+          "label": "Da thường – Da tương đối cân bằng."
+        },
+        {
+          "value": "unknown",
+          "label": "Chưa xác định được loại da."
+        }
+      ]
+    },
+    {
+      "id": "Q02",
+      "text": "Bạn đang gặp hoặc quan tâm đến những vấn đề nào của làn da?",
+      "type": "multiple",
+      "exclusive": "none",
+      "options": [
+        {
+          "value": "hidden-acne",
+          "label": "Mụn ẩn"
+        },
+        {
+          "value": "blackheads",
+          "label": "Mụn đầu đen"
+        },
+        {
+          "value": "inflamed-acne",
+          "label": "Mụn viêm"
+        },
+        {
+          "value": "oil",
+          "label": "Dầu thừa, da bóng nhờn"
+        },
+        {
+          "value": "pores",
+          "label": "Lỗ chân lông dễ nhìn thấy"
+        },
+        {
+          "value": "dehydration",
+          "label": "Da khô, thiếu ẩm"
+        },
+        {
+          "value": "dullness",
+          "label": "Da xỉn màu, thiếu sức sống"
+        },
+        {
+          "value": "marks",
+          "label": "Thâm sau mụn"
+        },
+        {
+          "value": "none",
+          "label": "Da không có vấn đề cụ thể"
+        }
+      ]
+    },
+    {
+      "id": "Q03",
+      "text": "Da bạn có thường bị kích ứng khi sử dụng mỹ phẩm mới không?",
+      "type": "single",
+      "options": [
+        {
+          "value": "often",
+          "label": "Thường xuyên"
+        },
+        {
+          "value": "sometimes",
+          "label": "Thỉnh thoảng"
+        },
+        {
+          "value": "rarely",
+          "label": "Hiếm khi"
+        },
+        {
+          "value": "unknown",
+          "label": "Chưa xác định"
+        }
+      ]
+    },
+    {
+      "id": "Q04",
+      "text": "Bạn đang sở hữu và sử dụng những sản phẩm chăm sóc da nào?",
+      "type": "multiple",
+      "exclusive": "none",
+      "options": [
+        {
+          "value": "makeup",
+          "label": "Tẩy trang"
+        },
+        {
+          "value": "cleanse",
+          "label": "Sữa rửa mặt"
+        },
+        {
+          "value": "tone",
+          "label": "Toner"
+        },
+        {
+          "value": "serum",
+          "label": "Serum"
+        },
+        {
+          "value": "treatment",
+          "label": "Sản phẩm treatment (AHA, BHA, Retinol...)"
+        },
+        {
+          "value": "moisturize",
+          "label": "Kem dưỡng ẩm"
+        },
+        {
+          "value": "sunscreen",
+          "label": "Kem chống nắng"
+        },
+        {
+          "value": "none",
+          "label": "Chưa sử dụng sản phẩm nào"
+        }
+      ]
+    },
+    {
+      "id": "Q05",
+      "text": "Bạn có kinh nghiệm chăm sóc da ở mức nào?",
+      "type": "single",
+      "options": [
+        {
+          "value": "new",
+          "label": "Chưa từng skincare"
+        },
+        {
+          "value": "beginner",
+          "label": "Mới bắt đầu tìm hiểu về skincare"
+        },
+        {
+          "value": "regular",
+          "label": "Đã có routine chăm sóc da cơ bản"
+        },
+        {
+          "value": "experienced",
+          "label": "Có kinh nghiệm và hiểu về các hoạt chất chăm sóc da"
+        }
+      ]
+    },
+    {
+      "id": "Q06",
+      "text": "Bạn có thể dành bao nhiêu thời gian cho việc chăm sóc da mỗi ngày?",
+      "type": "single",
+      "options": [
+        {
+          "value": "under-5",
+          "label": "Dưới 5 phút"
+        },
+        {
+          "value": "5-10",
+          "label": "Từ 5–10 phút"
+        },
+        {
+          "value": "10-15",
+          "label": "Từ 10–15 phút"
+        },
+        {
+          "value": "over-15",
+          "label": "Trên 15 phút"
+        }
+      ]
+    },
+    {
+      "id": "Q07",
+      "text": "Bạn gặp những khó khăn nào khi chăm sóc da trong mùa thi?",
+      "type": "multiple",
+      "options": [
+        {
+          "value": "time",
+          "label": "Không có nhiều thời gian"
+        },
+        {
+          "value": "forget",
+          "label": "Thường xuyên quên skincare"
+        },
+        {
+          "value": "choice",
+          "label": "Không biết lựa chọn sản phẩm phù hợp"
+        },
+        {
+          "value": "budget",
+          "label": "Ngân sách hạn chế"
+        },
+        {
+          "value": "steps",
+          "label": "Routine có quá nhiều bước"
+        },
+        {
+          "value": "habit",
+          "label": "Khó duy trì thói quen chăm sóc da"
+        },
+        {
+          "value": "none",
+          "label": "Không gặp khó khăn cụ thể"
+        }
+      ]
+    },
+    {
+      "id": "Q08",
+      "text": "Mục tiêu chăm sóc da của bạn là gì?",
+      "type": "multiple",
+      "max": 3,
+      "options": [
+        {
+          "value": "cleansing",
+          "label": "Làm sạch da"
+        },
+        {
+          "value": "oil-control",
+          "label": "Kiểm soát dầu thừa"
+        },
+        {
+          "value": "acne-care",
+          "label": "Hỗ trợ chăm sóc da có mụn"
+        },
+        {
+          "value": "hydration",
+          "label": "Dưỡng ẩm và phục hồi da"
+        },
+        {
+          "value": "brightening",
+          "label": "Làm sáng và đều màu da"
+        },
+        {
+          "value": "marks-care",
+          "label": "Hỗ trợ cải thiện thâm sau mụn"
+        },
+        {
+          "value": "maintenance",
+          "label": "Duy trì làn da khỏe mạnh"
+        }
+      ]
+    },
+    {
+      "id": "Q09",
+      "text": "Ngân sách bạn dự kiến dành cho các sản phẩm skincare cần mua thêm là bao nhiêu?",
+      "type": "single",
+      "options": [
+        {
+          "value": "under-200000",
+          "label": "Dưới 200.000 VNĐ",
+          "ceiling": 199999
+        },
+        {
+          "value": "350000",
+          "label": "Từ 200.000 – 350.000 VNĐ",
+          "ceiling": 350000
+        },
+        {
+          "value": "500000",
+          "label": "Từ 350.000 – 500.000 VNĐ",
+          "ceiling": 500000
+        },
+        {
+          "value": "700000",
+          "label": "Từ 500.000 – 700.000 VNĐ",
+          "ceiling": 700000
+        },
+        {
+          "value": "1000000",
+          "label": "Từ 700.000 – 1.000.000 VNĐ",
+          "ceiling": 1000000
+        },
+        {
+          "value": "custom",
+          "label": "Trên 1.000.000 VNĐ"
+        }
+      ]
+    },
+    {
+      "id": "Q10",
+      "text": "Bạn mong muốn quy trình chăm sóc da như thế nào?",
+      "type": "single",
+      "options": [
+        {
+          "value": "minimal",
+          "label": "Minimal Routine – Tối giản, ưu tiên các bước thiết yếu"
+        },
+        {
+          "value": "basic",
+          "label": "Basic Routine – Quy trình chăm sóc cơ bản"
+        },
+        {
+          "value": "advanced",
+          "label": "Advanced Routine – Có thêm bước chăm sóc chuyên biệt"
+        },
+        {
+          "value": "smart",
+          "label": "Smart Routine – Để Dr.Ceutics đề xuất"
+        }
+      ]
+    }
   ]
 }

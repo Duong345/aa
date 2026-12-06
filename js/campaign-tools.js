@@ -22,7 +22,7 @@ function webUrl(value, base = location.href) {
 function campaignUrl(source, medium, content) {
   const url = webUrl(config.VITE_PUBLIC_CAMPAIGN_URL) ?? new URL("campaign.html", location.href);
   url.search = new URLSearchParams({
-    utm_source: source, utm_medium: medium, utm_campaign: "shine_with_confidence", utm_content: content,
+    utm_source: source, utm_medium: medium, utm_campaign: "wash_away_shine_on", utm_content: content,
   });
   url.hash = "";
   return url;
@@ -35,7 +35,7 @@ function setupVideo(root) {
   video.controls = true;
   video.preload = "none";
   video.playsInline = true;
-  video.setAttribute("aria-label", "Video chiến dịch Shine with Confidence");
+  video.setAttribute("aria-label", "Video chiến dịch Wash Away, Shine On");
   const poster = webUrl(config.VITE_CAMPAIGN_POSTER_URL);
   if (poster) video.poster = poster.href;
   const captions = webUrl(config.VITE_CAMPAIGN_CAPTIONS_URL);
@@ -90,10 +90,10 @@ function setupCampaignQr() {
       image.src = png;
       image.width = 256;
       image.height = 256;
-      image.alt = "Mã QR mở trang chiến dịch Shine with Confidence";
+      image.alt = "Mã QR mở trang chiến dịch Wash Away, Shine On";
       const download = document.createElement("a");
       download.href = png;
-      download.download = "shine-with-confidence-qr.png";
+      download.download = "wash-away-shine-on-qr.png";
       download.textContent = "Tải ảnh QR";
       result.replaceChildren(image, download);
       button.hidden = true;
@@ -147,10 +147,10 @@ export function initCampaignTools() {
     const button = event.target.closest("[data-share-campaign]");
     if (!button) return;
     const url = campaignUrl("share", "social", button.dataset.shareCampaign === "challenge" ? "challenge_complete" : "campaign_share");
-    const title = "Shine with Confidence · Dr.Ceutics";
+    const title = "Wash Away, Shine On · Dr.Ceutics";
     const text = button.dataset.shareCampaign === "challenge"
-      ? "Mình đã hoàn thành 7-Day Skin Smart Challenge. Cùng tham gia nhé! #SkinSmartStudySmart"
-      : "Cùng xây dựng routine mùa thi với #SkinSmartStudySmart.";
+      ? "Mình đã hoàn thành 7-Day Skin Smart Challenge. Cùng tham gia nhé! #WashAwayShineOn"
+      : "Cùng xây dựng routine mùa thi với #WashAwayShineOn.";
     try {
       if (navigator.share) {
         await navigator.share({ title, text, url: url.href });

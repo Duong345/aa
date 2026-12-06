@@ -7,6 +7,7 @@ export const concernLabels = {
 };
 
 const localProductImages = {
+  "demo-cleanser-gentle": new URL("../assets/products/gentle-olive-768.png", import.meta.url).href,
   "demo-moisturizer-rich": new URL("../assets/products/hyaluronic-768.png", import.meta.url).href,
   "demo-serum-focus": new URL("../assets/products/aha-768.png", import.meta.url).href,
   "demo-sunscreen-daily": new URL("../assets/products/product-placeholder.svg", import.meta.url).href,

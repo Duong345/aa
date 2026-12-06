@@ -49,12 +49,30 @@ function renderHeader() {
 
   const button = target.querySelector(".menu-button");
   const nav = target.querySelector(".site-nav");
-  button.addEventListener("click", () => {
-    const open = button.getAttribute("aria-expanded") === "true";
-    button.setAttribute("aria-expanded", String(!open));
-    button.setAttribute("aria-label", open ? "Mở menu" : "Đóng menu");
-    nav.classList.toggle("is-open", !open);
-    document.body.classList.toggle("menu-open", !open);
+  const isMenuOpen = () => button.getAttribute("aria-expanded") === "true";
+  function setMenuOpen(open) {
+    button.setAttribute("aria-expanded", String(open));
+    button.setAttribute("aria-label", open ? "Đóng menu" : "Mở menu");
+    nav.classList.toggle("is-open", open);
+    document.body.classList.toggle("menu-open", open);
+  }
+  button.addEventListener("click", (event) => {
+    const open = !isMenuOpen();
+    setMenuOpen(open);
+    if (open && event.detail === 0) {
+      requestAnimationFrame(() => {
+        if (isMenuOpen()) nav.querySelector("a").focus({ preventScroll: true });
+      });
+    }
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key !== "Escape" || !isMenuOpen()) return;
+    event.preventDefault();
+    setMenuOpen(false);
+    button.focus();
+  });
+  matchMedia("(max-width: 64rem)").addEventListener("change", (event) => {
+    if (!event.matches && isMenuOpen()) setMenuOpen(false);
   });
 }
 
@@ -160,7 +178,6 @@ function initMotion() {
     ".catalog-page .toolbar",
     "main .product-card",
     "main .category-tile",
-    "main .campaign-panel__copy > *",
     "main .blog-preview",
     "main .card",
     "main .challenge-day",
